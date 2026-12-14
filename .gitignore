@@ -1,0 +1,6 @@
+node_modules
+barangay.db
+barangay.db-wal
+barangay.db-shm
+uploads
+.env

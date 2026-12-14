@@ -1,0 +1,8 @@
+{
+  "name": "barangay-clearance",
+  "version": "2.0.0",
+  "private": true,
+  "description": "Barangay clearance app with a Node.js server and SQLite database (no npm packages needed)",
+  "scripts": { "start": "node server.js", "phone": "node server.js --lan" },
+  "engines": { "node": ">=22.13" }
+}
